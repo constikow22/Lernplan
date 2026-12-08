@@ -411,11 +411,14 @@
         },
         {
           "id": "c9-4",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:12",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Lorenzen",
+            "Fuchs"
+          ],
+          "reference": "VBlBW 2023, 482"
         },
         {
           "id": "c9-5",
@@ -474,35 +477,46 @@
       "cases": [
         {
           "id": "c11-1",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:13",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Richter",
+            "Sokol"
+          ],
+          "reference": "JA 2011, 521"
         },
         {
           "id": "c11-2",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:13",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Seidel",
+            "Stendel",
+            "Lang"
+          ],
+          "reference": "Besonderes Verwaltungsrecht, 4. Aufl. 2023, Fall 3"
         },
         {
           "id": "c11-3",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:14",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Gerbig"
+          ],
+          "reference": "JuS 2009, 836"
         },
         {
           "id": "c11-4",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:14",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Schoberth"
+          ],
+          "reference": "JuS 2010, 239"
         },
         {
           "id": "c11-5",
@@ -532,19 +546,26 @@
         },
         {
           "id": "c12-2",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:12",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Oğlakcıoğlu",
+            "Rückert"
+          ],
+          "reference": "Fälle zum Strafrecht BT, 2. Aufl. 2022, Fall 11"
         },
         {
           "id": "c12-3",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:12",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Burghardt",
+            "Biastoch",
+            "Reisch"
+          ],
+          "reference": "ZJS 2023, 1052"
         }
       ]
     },
@@ -604,19 +625,23 @@
       "cases": [
         {
           "id": "c14-1",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:13",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Moldenhauer"
+          ],
+          "reference": "JA 2024, 206"
         },
         {
           "id": "c14-2",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:13",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Epik"
+          ],
+          "reference": "JA 2023, 823"
         }
       ]
     },
@@ -676,19 +701,24 @@
       "cases": [
         {
           "id": "c16-1",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:14",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Schmidt"
+          ],
+          "reference": "ZJS 2023, 875"
         },
         {
           "id": "c16-2",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:14",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Boatright",
+            "Pommerenke"
+          ],
+          "reference": "ZJS 2023, 1368"
         }
       ]
     },
