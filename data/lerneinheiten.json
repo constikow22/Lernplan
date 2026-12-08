@@ -3687,6 +3687,735 @@
           ]
         }
       ]
+    },
+    {
+      "id": "Strafrecht:12",
+      "subject": "Strafrecht",
+      "section": "Strafrecht",
+      "number": 12,
+      "publishedOn": "2026-11-23",
+      "calendarWeek": "2026-W48",
+      "topic": "Anschlussdelikte; Hausfriedensbruch; Wiederholung",
+      "objectives": [
+        "Begünstigung, Strafvereitelung, Hehlerei, Geldwäsche",
+        "Wiederholung der Themen der letzten Wochen",
+        "Hausfriedensbruch"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1834573",
+      "literature": [
+        {
+          "id": "Strafrecht:12:0",
+          "type": "Fall der Woche",
+          "reference": "Fall 12",
+          "description": "",
+          "authors": []
+        },
+        {
+          "id": "Strafrecht:12:1",
+          "type": "Didaktischer Beitrag",
+          "reference": "Wiedmer, JuS 2021, 207",
+          "description": "",
+          "authors": [
+            "Wiedmer"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:2",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kuhli, JuS 2013, 21; 115",
+          "description": "",
+          "authors": [
+            "Kuhli"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Klesczewski/Knaupe/Schröder, JuS 2022, 521",
+          "description": "",
+          "authors": [
+            "Klesczewski",
+            "Knaupe",
+            "Schröder"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kaspar, JuS 2012, 628",
+          "description": "",
+          "authors": [
+            "Kaspar"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Reisch, JuS 2023, 207",
+          "description": "",
+          "authors": [
+            "Reisch"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Jahn/Reichart, JuS 2009, 309",
+          "description": "",
+          "authors": [
+            "Jahn",
+            "Reichart"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Wolf, JA 2024, 1006",
+          "description": "",
+          "authors": [
+            "Wolf"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:8",
+          "type": "Didaktischer Beitrag",
+          "reference": "Schrott, JA 2023, 735",
+          "description": "",
+          "authors": [
+            "Schrott"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:9",
+          "type": "Lerngruppenfall",
+          "reference": "Oğlakcıoğlu/Rückert, Fälle zum Strafrecht BT, 2. Aufl. 2022, Fall 11",
+          "description": "",
+          "authors": [
+            "Oğlakcıoğlu",
+            "Rückert"
+          ]
+        },
+        {
+          "id": "Strafrecht:12:10",
+          "type": "Lerngruppenfall",
+          "reference": "Burghardt/Biastoch/Reisch, ZJS 2023, 1052",
+          "description": "",
+          "authors": [
+            "Burghardt",
+            "Biastoch",
+            "Reisch"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Strafrecht:13",
+      "subject": "Strafrecht",
+      "section": "Strafrecht",
+      "number": 13,
+      "publishedOn": "2026-11-30",
+      "calendarWeek": "2026-W49",
+      "topic": "Brandstiftung, Untreue, Sachbeschädigung",
+      "objectives": [
+        "Brandstiftung",
+        "Sachbeschädigung",
+        "Versicherungsbetrug insbesondere in Verbindung mit Brandstiftungsdelikten",
+        "Untreue"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1836843",
+      "literature": [
+        {
+          "id": "Strafrecht:13:0",
+          "type": "Fall der Woche",
+          "reference": "Fall 13",
+          "description": "",
+          "authors": []
+        },
+        {
+          "id": "Strafrecht:13:1",
+          "type": "Didaktischer Beitrag",
+          "reference": "Seitz/Nussbaum, JuS 2019, 1060",
+          "description": "",
+          "authors": [
+            "Seitz",
+            "Nussbaum"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:2",
+          "type": "Didaktischer Beitrag",
+          "reference": "Oğlakcıoğlu, JA 2017, 745",
+          "description": "",
+          "authors": [
+            "Oğlakcıoğlu"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Becker/Rönnau, JuS 2017, 499",
+          "description": "",
+          "authors": [
+            "Becker",
+            "Rönnau"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Ladiges, JuS 2018, 657; 754",
+          "description": "",
+          "authors": [
+            "Ladiges"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Eisele/Bechtel, JuS 2018, 97",
+          "description": "",
+          "authors": [
+            "Eisele",
+            "Bechtel"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Rönnau/Saathof, JuS 2024, 1158",
+          "description": "",
+          "authors": [
+            "Rönnau",
+            "Saathof"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:7",
+          "type": "Lerngruppenfall",
+          "reference": "Moldenhauer, JA 2024, 206",
+          "description": "",
+          "authors": [
+            "Moldenhauer"
+          ]
+        },
+        {
+          "id": "Strafrecht:13:8",
+          "type": "Lerngruppenfall",
+          "reference": "Epik, JA 2023, 823",
+          "description": "",
+          "authors": [
+            "Epik"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Strafrecht:14",
+      "subject": "Strafrecht",
+      "section": "Strafrecht",
+      "number": 14,
+      "publishedOn": "2026-12-07",
+      "calendarWeek": "2026-W50",
+      "topic": "Urkundendelikte, Freiheitsberaubung, Nötigung, erpresserischer Menschenraub und Geiselnahme",
+      "objectives": [
+        "Urkundendelikte",
+        "Freiheitsberaubung, Nötigung",
+        "Erpresserischer Menschenraub und Geiselnahme"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1838906",
+      "literature": [
+        {
+          "id": "Strafrecht:14:0",
+          "type": "Fall der Woche",
+          "reference": "Fall 14",
+          "description": "",
+          "authors": []
+        },
+        {
+          "id": "Strafrecht:14:1",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bode/Ligocki, JuS 2015, 989; 1071",
+          "description": "",
+          "authors": [
+            "Bode",
+            "Ligocki"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:2",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kudlich, JA 2022, 345",
+          "description": "",
+          "authors": [
+            "Kudlich"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kudlich, JA 2019, 272",
+          "description": "",
+          "authors": [
+            "Kudlich"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Buchholz/Schmidt, JA 2019, 197",
+          "description": "",
+          "authors": [
+            "Buchholz",
+            "Schmidt"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Elsner, JuS 2006, 784",
+          "description": "",
+          "authors": [
+            "Elsner"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bosch, JURA 2024, 788",
+          "description": "",
+          "authors": [
+            "Bosch"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bosch, JURA 2023, 1481",
+          "description": "",
+          "authors": [
+            "Bosch"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:8",
+          "type": "Didaktischer Beitrag",
+          "reference": "Nestler, JURA 2024, 559",
+          "description": "",
+          "authors": [
+            "Nestler"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:9",
+          "type": "Didaktischer Beitrag",
+          "reference": "Höft, JURA 2024, 1106",
+          "description": "",
+          "authors": [
+            "Höft"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:10",
+          "type": "Lerngruppenfall",
+          "reference": "Schmidt, ZJS 2023, 875",
+          "description": "",
+          "authors": [
+            "Schmidt"
+          ]
+        },
+        {
+          "id": "Strafrecht:14:11",
+          "type": "Lerngruppenfall",
+          "reference": "Boatright/Pommerenke, ZJS 2023, 1368",
+          "description": "",
+          "authors": [
+            "Boatright",
+            "Pommerenke"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Verwaltungsrecht:12",
+      "subject": "Öffentliches Recht",
+      "section": "Verwaltungsrecht",
+      "number": 12,
+      "publishedOn": "2026-11-23",
+      "calendarWeek": "2026-W48",
+      "topic": "Polizei- und Ordnungsrecht IV",
+      "objectives": [
+        "Polizeiverordnungen, insbesondere § 17 PolG",
+        "Alkoholkonsumverbot, § 18 PolG",
+        "Versammlungsrecht",
+        "Abgrenzung Rechtsverordnung zu Allgemeinverfügung"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1834592",
+      "literature": [
+        {
+          "id": "Verwaltungsrecht:12:0",
+          "type": "Selbststudiumsfall",
+          "reference": "Körner, VBlBW-Sonderbeilage 2021, 37",
+          "description": "",
+          "authors": [
+            "Körner"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:1",
+          "type": "Selbststudiumsfall",
+          "reference": "Seidel/Stendel/Lang, Besonderes Verwaltungsrecht, 4. Aufl. 2023, Fall 20, S. 437 ff.",
+          "description": "",
+          "authors": [
+            "Seidel",
+            "Stendel",
+            "Lang"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:2",
+          "type": "Selbststudiumsfall",
+          "reference": "Suchrow-Köster, Verbot von Parolen auf Versammlungen",
+          "description": "",
+          "authors": [
+            "Suchrow-Köster"
+          ],
+          "url": "https://examensgerecht.de/verbot-von-parolen-auf-versammlungen/"
+        },
+        {
+          "id": "Verwaltungsrecht:12:3",
+          "type": "Selbststudiumsfall",
+          "reference": "Scharpf, JuS 2011, 528",
+          "description": "",
+          "authors": [
+            "Scharpf"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Redder, JURA 2024, 114",
+          "description": "",
+          "authors": [
+            "Redder"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Gröpl/Leinenbach, JA 2018, 8",
+          "description": "",
+          "authors": [
+            "Gröpl",
+            "Leinenbach"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bünnigmann, JuS 2016, 695",
+          "description": "",
+          "authors": [
+            "Bünnigmann"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Pracht/Durakovic, JuS 2024, 929",
+          "description": "",
+          "authors": [
+            "Pracht",
+            "Durakovic"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:8",
+          "type": "Didaktischer Beitrag",
+          "reference": "Schoch, JURA 2005, 600",
+          "description": "",
+          "authors": [
+            "Schoch"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:9",
+          "type": "Didaktischer Beitrag",
+          "reference": "Honer/Holst, JA 2024, 129",
+          "description": "",
+          "authors": [
+            "Honer",
+            "Holst"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:10",
+          "type": "Lerngruppenfall",
+          "reference": "Lorenzen/Fuchs, VBlBW 2023, 482",
+          "description": "",
+          "authors": [
+            "Lorenzen",
+            "Fuchs"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:12:11",
+          "type": "Lerngruppenfall",
+          "reference": "Fall: Jungbusch unter dem Druck von Alkohol und Lärm",
+          "description": "",
+          "authors": []
+        }
+      ]
+    },
+    {
+      "id": "Verwaltungsrecht:13",
+      "subject": "Öffentliches Recht",
+      "section": "Verwaltungsrecht",
+      "number": 13,
+      "publishedOn": "2026-11-30",
+      "calendarWeek": "2026-W49",
+      "topic": "Baurecht I: Bebauungs- und Flächennutzungsplan, Planerhaltung, Veränderungssperre",
+      "objectives": [
+        "Flächennutzungsplan",
+        "Bebauungsplan",
+        "Abwägungsfehlerlehre",
+        "Planerhaltung",
+        "Veränderungssperre und Zurückstellung nach §§ 14, 15 BauGB"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1836858",
+      "literature": [
+        {
+          "id": "Verwaltungsrecht:13:0",
+          "type": "Selbststudiumsfall",
+          "reference": "Faber, JuS 2019, 1084",
+          "description": "",
+          "authors": [
+            "Faber"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:1",
+          "type": "Selbststudiumsfall",
+          "reference": "Hanke/Steinbach, JA 2011, 202",
+          "description": "",
+          "authors": [
+            "Hanke",
+            "Steinbach"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:2",
+          "type": "Selbststudiumsfall",
+          "reference": "Michaelis, Verwaltungsgerichtliche Praxis 2015, Fall 1",
+          "description": "",
+          "authors": [
+            "Michaelis"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Göckler/Hölscher/Zinger, JURA 2020, 1309",
+          "description": "",
+          "authors": [
+            "Göckler",
+            "Hölscher",
+            "Zinger"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Martini, JuS 2012, 126",
+          "description": "",
+          "authors": [
+            "Martini"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Krüper, ZJS 2016, 546",
+          "description": "",
+          "authors": [
+            "Krüper"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kersten, JURA 2013, 478",
+          "description": "",
+          "authors": [
+            "Kersten"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Decker, JA 2010, 653",
+          "description": "",
+          "authors": [
+            "Decker"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:8",
+          "type": "Didaktischer Beitrag",
+          "reference": "Jeromin, NVwZ 2006, 1374",
+          "description": "",
+          "authors": [
+            "Jeromin"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:9",
+          "type": "Didaktischer Beitrag",
+          "reference": "Scheidler, ZfBR 2019, 336",
+          "description": "",
+          "authors": [
+            "Scheidler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:10",
+          "type": "Lerngruppenfall",
+          "reference": "Richter/Sokol, JA 2011, 521",
+          "description": "",
+          "authors": [
+            "Richter",
+            "Sokol"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:13:11",
+          "type": "Lerngruppenfall",
+          "reference": "Seidel/Stendel/Lang, Besonderes Verwaltungsrecht, 4. Aufl. 2023, Fall 3",
+          "description": "",
+          "authors": [
+            "Seidel",
+            "Stendel",
+            "Lang"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Verwaltungsrecht:14",
+      "subject": "Öffentliches Recht",
+      "section": "Verwaltungsrecht",
+      "number": 14,
+      "publishedOn": "2026-12-07",
+      "calendarWeek": "2026-W50",
+      "topic": "Baurecht II: Bauplanungsrecht, Bauvorhaben im Außenbereich, Bestandsschutz",
+      "objectives": [
+        "Bauplanungsrechtliche Prüfung nach §§ 29 ff. BauGB",
+        "Bauvorhaben im Außenbereich nach § 35 BauGB",
+        "Bestandsschutz im Baurecht"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1838993",
+      "literature": [
+        {
+          "id": "Verwaltungsrecht:14:0",
+          "type": "Selbststudiumsfall",
+          "reference": "Droege, JuS 2007, 250",
+          "description": "",
+          "authors": [
+            "Droege"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:1",
+          "type": "Selbststudiumsfall",
+          "reference": "Hilliger, JA 2019, 124",
+          "description": "",
+          "authors": [
+            "Hilliger"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:2",
+          "type": "Selbststudiumsfall",
+          "reference": "Janson/Schultes, JuS 2016, 618",
+          "description": "",
+          "authors": [
+            "Janson",
+            "Schultes"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Scheidler, ZfBR 2016, 116",
+          "description": "",
+          "authors": [
+            "Scheidler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Müller, ZJS 2021, 14",
+          "description": "",
+          "authors": [
+            "Müller"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Herbolsheimer/Krüper, JURA 2020, 22",
+          "description": "",
+          "authors": [
+            "Herbolsheimer",
+            "Krüper"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Kümper, JuS 2023, 638; 729",
+          "description": "",
+          "authors": [
+            "Kümper"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Scheidler, ZfBR 2021, 25",
+          "description": "",
+          "authors": [
+            "Scheidler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:8",
+          "type": "Didaktischer Beitrag",
+          "reference": "Wickel, JURA 2019, 268",
+          "description": "",
+          "authors": [
+            "Wickel"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:9",
+          "type": "Lerngruppenfall",
+          "reference": "Gerbig, JuS 2009, 836",
+          "description": "",
+          "authors": [
+            "Gerbig"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:14:10",
+          "type": "Lerngruppenfall",
+          "reference": "Schoberth, JuS 2010, 239",
+          "description": "",
+          "authors": [
+            "Schoberth"
+          ]
+        }
+      ]
     }
   ]
 }
