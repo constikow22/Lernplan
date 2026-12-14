@@ -4416,6 +4416,235 @@
           ]
         }
       ]
+    },
+    {
+      "id": "Strafrecht:15",
+      "subject": "Strafrecht",
+      "section": "Strafrecht",
+      "number": 15,
+      "publishedOn": "2026-12-14",
+      "calendarWeek": "2026-W51",
+      "topic": "Aussagedelikte, Ehrdelikte, Bedrohung",
+      "objectives": [
+        "Aussagedelikte",
+        "Ehrdelikte",
+        "Bedrohung"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1840657",
+      "literature": [
+        {
+          "id": "Strafrecht:15:0",
+          "type": "Fall der Woche",
+          "reference": "Fall 15",
+          "description": "Aussagedelikte und Beteiligung hieran",
+          "authors": []
+        },
+        {
+          "id": "Strafrecht:15:1",
+          "type": "Didaktischer Beitrag",
+          "reference": "Petersen, JA 2025, 529",
+          "description": "",
+          "authors": [
+            "Petersen"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:2",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bosch, JURA 2015, 1295",
+          "description": "",
+          "authors": [
+            "Bosch"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:3",
+          "type": "Didaktischer Beitrag",
+          "reference": "Bosch, JURA 2024, 818",
+          "description": "",
+          "authors": [
+            "Bosch"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Mitsch, ZJS 2022, 182",
+          "description": "",
+          "authors": [
+            "Mitsch"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Stark-Lütke/Schwienhorst, ZJS 2026, 555",
+          "description": "",
+          "authors": [
+            "Stark-Lütke",
+            "Schwienhorst"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Hecker, JuS 2025, 274",
+          "description": "",
+          "authors": [
+            "Hecker"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Heger, JA 2014, 754",
+          "description": "",
+          "authors": [
+            "Heger"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:8",
+          "type": "Lerngruppenfall",
+          "reference": "Zöller, JA 2021, 731",
+          "description": "",
+          "authors": [
+            "Zöller"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:9",
+          "type": "Lerngruppenfall",
+          "reference": "Klesczewski/Hawickhorst, JA 2013, 589",
+          "description": "",
+          "authors": [
+            "Klesczewski",
+            "Hawickhorst"
+          ]
+        },
+        {
+          "id": "Strafrecht:15:10",
+          "type": "Lerngruppenfall",
+          "reference": "Cypher, JA 2025, 294",
+          "description": "",
+          "authors": [
+            "Cypher"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "Verwaltungsrecht:15",
+      "subject": "Öffentliches Recht",
+      "section": "Verwaltungsrecht",
+      "number": 15,
+      "publishedOn": "2026-12-14",
+      "calendarWeek": "2026-W51",
+      "topic": "Baurecht III: Innenbereich, Ausnahmen und Befreiungen, Bauordnungsrecht",
+      "objectives": [
+        "Bauplanungsrechtliche Prüfung nach §§ 29 ff. BauGB",
+        "Bauvorhaben im Innenbereich nach § 34 BauGB",
+        "BauNVO",
+        "Ausnahmen und Befreiungen gem. § 31 BauGB",
+        "Beteiligung der Gemeinde gem. § 36 BauGB",
+        "Bauvorbescheid gem. § 57 II LBO",
+        "Örtliche Bauvorschriften gem. § 74 LBO"
+      ],
+      "sourceUrl": "https://ilias.uni-mannheim.de/goto.php/fold/1840674",
+      "literature": [
+        {
+          "id": "Verwaltungsrecht:15:0",
+          "type": "Selbststudiumsfall",
+          "reference": "Schaupp, JuS 2022, 742",
+          "description": "",
+          "authors": [
+            "Schaupp"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:1",
+          "type": "Selbststudiumsfall",
+          "reference": "Zimmermann, JURA 2013, 833",
+          "description": "",
+          "authors": [
+            "Zimmermann"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:2",
+          "type": "Selbststudiumsfall",
+          "reference": "Kenschke, VBlBW 2018, 343",
+          "description": "",
+          "authors": [
+            "Kenschke"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:3",
+          "type": "Selbststudiumsfall",
+          "reference": "Haedicke, Verwaltungsgerichtliche Praxis 2019, Fall 8",
+          "description": "",
+          "authors": [
+            "Haedicke"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:4",
+          "type": "Didaktischer Beitrag",
+          "reference": "Hebeler, JA 2015, 401",
+          "description": "",
+          "authors": [
+            "Hebeler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:5",
+          "type": "Didaktischer Beitrag",
+          "reference": "Krüper, JURA 2017, 286; 532",
+          "description": "",
+          "authors": [
+            "Krüper"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:6",
+          "type": "Didaktischer Beitrag",
+          "reference": "Scheidler, ZfBR 2017, 750",
+          "description": "",
+          "authors": [
+            "Scheidler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:7",
+          "type": "Didaktischer Beitrag",
+          "reference": "Scheidler, VBlBW 2025, 6",
+          "description": "",
+          "authors": [
+            "Scheidler"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:8",
+          "type": "Lerngruppenfall",
+          "reference": "Brand/Kobitzsch, JURA 2012, 981",
+          "description": "",
+          "authors": [
+            "Brand",
+            "Kobitzsch"
+          ]
+        },
+        {
+          "id": "Verwaltungsrecht:15:9",
+          "type": "Lerngruppenfall",
+          "reference": "Kaiser/Städele, JURA 2017, 95",
+          "description": "",
+          "authors": [
+            "Kaiser",
+            "Städele"
+          ]
+        }
+      ]
     }
   ]
 }
