@@ -520,11 +520,14 @@
         },
         {
           "id": "c11-5",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:15",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Brand",
+            "Kobitzsch"
+          ],
+          "reference": "JURA 2012, 981"
         }
       ]
     },
@@ -577,11 +580,14 @@
       "cases": [
         {
           "id": "c13-1",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Verwaltungsrecht:15",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Kaiser",
+            "Städele"
+          ],
+          "reference": "JURA 2017, 95"
         },
         {
           "id": "c13-2",
@@ -770,19 +776,24 @@
       "cases": [
         {
           "id": "c18-1",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:15",
           "slot": 1,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Zöller"
+          ],
+          "reference": "JA 2021, 731"
         },
         {
           "id": "c18-2",
-          "status": "placeholder",
+          "status": "confirmed",
           "unitId": "Strafrecht:15",
           "slot": 2,
-          "authors": [],
-          "reference": null
+          "authors": [
+            "Klesczewski",
+            "Hawickhorst"
+          ],
+          "reference": "JA 2013, 589"
         }
       ]
     },
